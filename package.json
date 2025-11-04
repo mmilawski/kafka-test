@@ -1,0 +1,11 @@
+{
+  "name": "kafka-demo",
+  "type": "module",
+  "private": true,
+  "dependencies": { "kafkajs": "^2.2.4" },
+  "scripts": {
+    "produce": "node producer.js",
+    "consume": "node consumer.js",
+    "consume2": "node consumer2.js"
+  }
+}
